@@ -1,6 +1,6 @@
 <!-- Greeting & Emojis -->
 <h1 align="center">Olá! Me chamo Lucas.</h1>
-<p align="center">Estudante de Sistemas de Informação | PucPr</p>
+<p align="center">Estudante de Sistemas de Informação | Dev em formação</p>
 
 ---
 
