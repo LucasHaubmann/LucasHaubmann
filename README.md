@@ -31,5 +31,3 @@
 - 💼 LinkedIn: https://www.linkedin.com/in/lucas-haubmann/
 
 ---
-
-> **Este README está em constante evolução — fique à vontade para enviar sugestões 😉**
